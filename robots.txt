@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://atprime.ae/sitemap.xml
